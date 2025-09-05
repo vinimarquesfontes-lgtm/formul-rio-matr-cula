@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root { 
+    --fontfamily: 'Poppins', sans-serif;
+    --text:400 1rem var(--fontfamily);
+    --text-sm: 400 0.875rem var(--fontfamily);
+
+    --text-prymary: #292524;
+    --text-secondary: #57534E;
+    --text-tiertary: #E43A12;
+
+    --surface-prymary: #FFFFFF;
+    --surface-secondary: #FEE7D6;
+
+    --stroke-default: #D6D3D1;
+    --stroke-highlight: #F3541C;
+    --semantic-error: #DC2626;
+}
+
+body{
+    overflow:hidden;
+}
