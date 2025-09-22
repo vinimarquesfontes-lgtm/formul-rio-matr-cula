@@ -1,51 +1,56 @@
-#app{
+#app {
     display: grid;
-    grid-template-columns: 51.25% 48.75%;
-
+    grid-template-columns: 340px 1fr;
     height: 100vh;
-    overflow:hidden;
+    overflow: hidden;
 }
 
-main{
-    overflow:auto;
-    padding:4rem;
-
-    & .main-container{
-        max-width: 33rem;
-        margin-left: auto;
+main {
+    overflow: auto;
+    padding: 2rem 1rem;
+    background: #fff;
 }
 
-    & .back{
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        margin-bottom: 1.5rem;
-        }
-        & h1 {
-            font: 600 1.5rem/1.25 var(--fontfamily);
-            margin-bottom: 0.5rem;
-        }
-    }
+.main-container {
+    max-width: 340px;
+    margin: 0;
+}
 
+.back {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
 
-aside{
-    background-color:  var(--surface-secondary);
-    padding: 4rem;
+main h1 {
+    font: 600 1.5rem/1.25 var(--fontfamily);
+    margin-bottom: 0.5rem;
+}
 
-    & .aside-container{
-        max-width: 31rem;
-        margin-right: auto;
-        
-        & > img { 
-           margin-top: 2rem;
-        }
-    }
+aside {
+    background-color: #FFEFE3;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
 
-    & h2 {
-        font: 600 2.5rem/1.25 var(--fontfamily);
-        margin-bottom: .5rem;
-        & span {
-            color: var(--text-highlight);
-        }
-    }
+.aside-container {
+    max-width: 31rem;
+    margin-right: auto;
+}
+
+.aside-container > img {
+    margin-top: 2rem;
+}
+
+aside h2 {
+    font: 600 2.5rem/1.25 var(--fontfamily);
+    margin-bottom: .5rem;
+}
+
+aside h2 span {
+    color: var(--text-highlight);
 }
