@@ -1,19 +1,50 @@
+:root {
+    /* Text */
+    --text-primary: #292524;
+    --text-secondary: #57534E;
+    --text-tertiary: #8F8881;
+    --text-highlight: #E43A12;
+
+    /* Surface */
+    --surface-primary: #FFFFFF;
+    --surface-secondary: #FEF7D6;
+    --surface-disabled: #E7E5E4;
+
+    /* Stroke */
+    --stroke-default: #D6D3D1;
+    --stroke-highlight: #F3541C;
+
+    /* Semantic */
+    --semantic-error: #DC2626;
+
+    /* Supporting */
+    --orange: #F9A474;
+    --yellow: #FEDF6F;
+    --green: #C7D78D;
+    --blue: #B8CEDC;
+    --violet: #C3B2E7;
+    --pink: #F662A5;
+
+    /* Font */
+    --fontfamily: 'Poppins', sans-serif;
+    --text: 400 1rem/1.5 var(--fontfamily);
+    --text-sm: 400 0.875rem/1.5 var(--fontfamily);
+}
 #app {
     display: grid;
-    grid-template-columns: 340px 1fr;
+    grid-template-columns: 51.25% 48.75%;
     height: 100vh;
     overflow: hidden;
 }
 
 main {
     overflow: auto;
-    padding: 2rem 1rem;
-    background: #fff;
+    padding: 4rem;
 }
 
 .main-container {
-    max-width: 340px;
-    margin: 0;
+    max-width: 33rem;
+    margin-left: auto;
 }
 
 .back {
@@ -29,12 +60,8 @@ main h1 {
 }
 
 aside {
-    background-color: #FFEFE3;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: flex-start;
+    background-color: var(--surface-secondary);
+    padding: 4rem;
 }
 
 .aside-container {
@@ -53,4 +80,4 @@ aside h2 {
 
 aside h2 span {
     color: var(--text-highlight);
-}
+}    
