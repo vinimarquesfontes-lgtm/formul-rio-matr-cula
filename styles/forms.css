@@ -15,3 +15,7 @@ legend{
     font: 600 1.25rem/1.25 var(--fontfamily);
     margin-bottom: 1rem;
 }
+
+fieldset + fieldset{
+    margin-top: 3rem
+}
