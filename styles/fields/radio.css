@@ -1,0 +1,57 @@
+label + .radio-wrapper {
+  margin-top: 1rem;
+}
+
+.radio-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  gap: 1rem;
+}
+
+.radio-inner {
+  border: 1px solid var(--stroke-default);
+  border-radius: .5rem;
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  padding: 2rem .5rem .5rem;
+  position: relative;
+  cursor: pointer; /* Adicionado para melhor UX */
+  transition: border-color 0.2s ease; /* Adicionado para uma transição suave */
+}
+
+.radio-inner input,
+.radio-inner input:focus,
+.radio-inner input:hover {
+  all: unset;
+  position: absolute;
+  inset: 0;
+  pointer-events: none; /* Mantido para que o clique passe para o label/div */
+}
+
+.radio-image {
+  background-image: url(../../assets/icons/radio-default.svg);
+  width: 1.5rem;
+  height: 1.5rem;
+  position: absolute;
+  top: .5rem;
+  left: .5rem;
+  transition: background-image 0.2s ease; /* Adicionado para uma transição suave */
+}
+
+/* --- NOVAS REGRAS COM :has() --- */
+
+/* Estilos para quando o mouse está sobre o card ou o input tem foco */
+.radio-inner:hover,
+.radio-inner:has(input:focus) {
+  border-color: var(--stroke-highlight);
+}
+
+/* Estilos para quando o input dentro do card está selecionado */
+.radio-inner:has(input:checked) {
+  border-color: var(--stroke-highlight);
+}
+
+.radio-inner:has(input:checked) .radio-image {
+  background-image: url(../../assets/icons/radio-checked.svg); /* Lembre-se de criar e apontar para este ícone */
+}       
