@@ -1,0 +1,57 @@
+/* Estilos para o container principal dos termos */
+.terms-wrapper {
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start;
+}
+
+/* Estiliza o texto em negrito dentro dos termos */
+.terms-wrapper strong {
+    font-weight: 500;
+    color: var(--text-highlight);
+}
+
+/* Container do checkbox customizado */
+.checkbox-wrapper {
+    position: relative;
+}
+
+/* Esconde o checkbox padrão do navegador */
+.checkbox-wrapper [type="checkbox"] {
+    all: unset;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+/* Estiliza a imagem customizada (o quadrado) */
+.checkbox-image {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-image: url(../../assets/icons/radio-default.svg); /* Crie este ícone (quadrado vazio) */
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0; /* Impede que o ícone achate */
+}
+
+/* MUDA A IMAGEM QUANDO O CHECKBOX ESTÁ MARCADO */
+.checkbox-wrapper:has(input:checked) .checkbox-image {
+    background-image: url(../../assets/icons/radio-checked.svg); /* Crie este ícone (quadrado com check) */
+}
+
+/* Adiciona feedback visual para foco e hover */
+.checkbox-wrapper:has(input:focus) .checkbox-image,
+.terms-wrapper:hover .checkbox-image {
+    outline: 2px solid var(--surface-secondary);
+    border-radius: 2px;
+}
+
+/* Estilização para quando o campo é obrigatório e inválido */
+.input-wrapper:has(input[type="checkbox"]:required:invalid) > .terms-wrapper::before {
+    content: '';
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-image: url(../../assets/icons/alert-circle-orange.svg); /* Ícone de alerta */
+    margin-right: .5rem;
+}

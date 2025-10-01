@@ -1,0 +1,29 @@
+.button-group {
+    margin-top: 3rem;
+    display: flex;
+    gap: 1.25rem;
+    justify-content: flex-end;
+}
+
+.button {
+    border: 1px solid var(--stroke-highlight);
+    border-radius: .5rem;
+    padding: .75rem 2rem;
+    font: 600 1rem/1.5 var(--fontfamily);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.button.primary {
+    background-color: var(--stroke-highlight);
+    color: var(--surface-primary);
+}
+
+.button.secondary {
+    background-color: var(--surface-primary);
+    color: var(--stroke-highlight);
+}
+
+.button:hover {
+    filter: brightness(0.9);
+}
