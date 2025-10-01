@@ -26,198 +26,174 @@
                 <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã
                 </p>
 
-                <form method="post" enctype="multipart/form-data">
-                    <fieldset class="child-info">
+            <form method="post" enctype="multipart/form-data">
+    
+    <fieldset class="child-info">
+        <legend>Informações da criança</legend>
 
-                        <legend>Informações da criança</legend>
-
-                        <div class="wrapper">
-                            <label for="fullname">Nome completo</label>
-                            <input id='fullname' name="fullname" type="text" placeholder="Qual é o nome da criança?">
-                        </div>
-
-
-                        <label for="">Data de nascimento</label>
-                        <input type="date" id='birth' lang="pt-br">
-
-                        <div class="select-wrapper">
-                            <label for="gender">Sexo</label>
-                            <select name="gender" id="gender">
-                                <option value="female">Feminino</option>
-                                <option value="male">Masculino</option>
-                                <option value="na">Prefiro não responder</option>
-                            </select>
-                        </div>
-
-                        <div class="textarea-wrapper">
-                            <label for="medical-info">Informações médicas</label>
-                            <textarea name="medical-info" id="medical-info" cols="30" rows="5"
-                                placeholder="A criança possui alguma condição médica que devemos saber? (alergias, medicações, etc.)"></textarea>
-                        </div>
-
-                        <div class="droparea-wrapper">
-
-                            <label for="birth-file">Certidão de nascimento</label>
-                            <div class="dropzone">
-
-
-
-                                <input type="file" id='bith-file' name='birth-file'>
-
-
-
-                                <p>
-                                    Clique aqui para <br>
-                                    selecionar os arquivos
-                                </p>
-                            </div>
-
-                        </div>
-
-                    </fieldset>
-
-                    <fieldset class="address">
-                        <legend>Endereço residencial</legend>
-
-                        <div class="input-wrapper">
-                            <label for="cep">CEP</label>
-                            <input type="text" id="cep" name="cep">
-                        </div>
-
-                        <div class="flex">
-                            <div class="input-wrapper flex-2">
-                                <label for="street">Rua</label>
-                                <input type="text" id="street" name="street" value="Rua das Flores" disabled>
-                            </div>
-
-                            <div class="input-wrapper flex-1">
-                                <label for="number">Número</label>
-                                <input type="number" id="number" name="number">
-                            </div>
-                        </div>
-
-                            <div class="flex">
-                                <div class="input-wrapper flex-2">
-                                    <label for="cidade">Cidade</label>
-                                    <input type="text" id="cidade" name="cidade" value="São Paulo" disabled>
-                                </div>
-
-                                <div class="input-wrapper flex-1">
-                                    <label for="state">Estado</label>
-                                    <input type="text" id="state" name="state" disabled value="SP">
-                                </div>
-                            </div>
-                    </fieldset>
-
-                    <fieldset class="gardian">
-                        <legend>Informações do responsável</legend>
-
-                        <div class="input-wrapper">
-                            <label for="gardian">Nome do responsável</label><input
-                            type="text" id="gardian" name="gardian">
-                            <small>Principal responsável legal e contato de emergência</small>
-                        </div>
-
-                        <div class="input-wrapper">
-                            <label for="phone">Telefone</label>
-                            <input type="tell" id="phone" name="phone" placeholder="(11) 99999-9999">
-                        </div>
-
-                        <div class="input-wrapper">
-                            <label for="mail">Email</label>
-                            <input type="email" id="mail" name="mail" 
-                            required>
-                            <div class="error">
-                                <img src="assets/icons/alert-circle.svg" alt="ícone de alerta vermelho">
-                                <span>Insira um email válido</span>
-                            </div>
-                        </div>
-                    </fieldset>
-<fieldset class="enroll-options">
-    <legend>Opcões de matrícula</legend>
-
-    <div class="input-wrapper">
-        <label>Selecione o turno de estudo</label>
-
-        <div class="radio-wrapper">
-
-            <label class="radio-inner" for="morning">
-                <div class="radio-image"></div>
-                <input 
-                    type="radio" 
-                    name="study-shift" 
-                    value="morning" 
-                    id="morning">
-                <img src="assets/icons/sun-cloud-02.svg" alt="ícone de sol com nuvem">
-                <span>Manhã</span>
-            </label>
-
-            <label class="radio-inner" for="evening">
-                <div class="radio-image"></div>
-                <input 
-                    type="radio" 
-                    name="study-shift" 
-                    value="evening" 
-                    id="evening">
-                <img src="assets/icons/sun-02.svg" alt="ícone de sol">
-                <span>Tarde</span>
-            </label>
-            
+        <div class="input-wrapper">
+            <label for="fullname">Nome completo</label>
+            <input id='fullname' name="fullname" type="text" placeholder="Qual é o nome da criança?">
         </div>
-    </div>
+
+        <div class="input-wrapper">
+            <label for="birth">Data de nascimento</label>
+            <input type="date" id='birth' name="birth">
+        </div>
+
+        <div class="select-wrapper">
+            <label for="gender">Sexo</label>
+            <select name="gender" id="gender">
+                <option value="female">Feminino</option>
+                <option value="male">Masculino</option>
+                <option value="na">Prefiro não responder</option>
+            </select>
+        </div>
+
+        <div class="textarea-wrapper">
+            <label for="medical-info">Informações médicas</label>
+            <textarea name="medical-info" id="medical-info" cols="30" rows="5" placeholder="A criança possui alguma condição médica que devemos saber? (alergias, medicações, etc.)"></textarea>
+        </div>
+
+        <div class="droparea-wrapper">
+            <label for="birth-file">Certidão de nascimento</label>
+            <div class="dropzone">
+                <input type="file" id='birth-file' name='birth-file'>
+                <p>
+                    Clique aqui para <br>
+                    selecionar os arquivos
+                </p>
+            </div>
+        </div>
+    </fieldset>
+
+    <fieldset class="address">
+        <legend>Endereço residencial</legend>
+
+        <div class="input-wrapper">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" name="cep">
+        </div>
+
+        <div class="flex">
+            <div class="input-wrapper flex-2">
+                <label for="street">Rua</label>
+                <input type="text" id="street" name="street" value="Rua das Flores" disabled>
+            </div>
+            <div class="input-wrapper flex-1">
+                <label for="number">Número</label>
+                <input type="number" id="number" name="number">
+            </div>
+        </div>
+
+        <div class="flex">
+            <div class="input-wrapper flex-2">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade" value="São Paulo" disabled>
+            </div>
+            <div class="input-wrapper flex-1">
+                <label for="state">Estado</label>
+                <input type="text" id="state" name="state" disabled value="SP">
+            </div>
+        </div>
+    </fieldset>
+
+    <fieldset class="gardian">
+        <legend>Informações do responsável</legend>
+
+        <div class="input-wrapper">
+            <label for="gardian">Nome do responsável</label>
+            <input type="text" id="gardian" name="gardian">
+            <small>Principal responsável legal e contato de emergência</small>
+        </div>
+
+        <div class="input-wrapper">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999">
+        </div>
+
+        <div class="input-wrapper">
+            <label for="mail">Email</label>
+            <input type="email" id="mail" name="mail" required>
+            <div class="error">
+                <img src="assets/icons/alert-circle.svg" alt="ícone de alerta vermelho">
+                <span>Insira um email válido</span>
+            </div>
+        </div>
+    </fieldset>
+    <fieldset class="enroll-options">
+        <legend>Opções de matrícula</legend>
+
+        <div class="input-wrapper">
+            <label>Selecione o turno de estudo</label>
+            <div class="radio-wrapper">
+                <label class="radio-inner" for="morning">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="study-shift" value="morning" id="morning" required>
+                    <img src="assets/icons/sun-cloud-02.svg" alt="ícone de sol com nuvem">
+                    <span>Manhã</span>
+                </label>
+                <label class="radio-inner" for="evening">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="study-shift" value="evening" id="evening">
+                    <img src="assets/icons/sun-02.svg" alt="ícone de sol">
+                    <span>Tarde</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="input-wrapper">
+            <label>Em qual esporte você gostaria de inscrever seu filho?</label>
+            <div class="radio-wrapper">
+                <label class="radio-inner" for="football">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="sport" value="football" id="football" required>
+                    <img src="assets/icons/football.svg" alt="ícone de futebol">
+                    <span>Futebol</span>
+                </label>
+                <label class="radio-inner" for="basketball">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="sport" value="basketball" id="basketball">
+                    <img src="assets/icons/basketball-02.svg" alt="ícone de basquete">
+                    <span>Basquete</span>
+                </label>
+                <label class="radio-inner" for="swimming">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="sport" value="swimming" id="swimming">
+                    <img src="assets/icons/swimming.svg" alt="ícone de natação">
+                    <span>Natação</span>
+                </label>
+                <label class="radio-inner" for="yoga">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="sport" value="yoga" id="yoga">
+                    <img src="assets/icons/yoga-02.svg" alt="ícone de yoga">
+                    <span>Yoga</span>
+                </label>
+                <label class="radio-inner" for="volei">
+                    <div class="radio-image"></div>
+                    <input type="radio" name="sport" value="volei" id="volei">
+                    <img src="assets/icons/volleyball.svg" alt="ícone de vôlei">
+                    <span>Vôlei</span>
+                </label>
+            </div>
+        </div>
+    </fieldset>
 
     <div class="input-wrapper">
-    <label>Em qual esporte você gostaria de inscrever seu filho?</label>
-
-    <div class="radio-wrapper">
-
-        <label class="radio-inner" for="football">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="football" id="football">
-            <img src="assets/icons/football.svg" alt="ícone de futebol">
-            <span>Futebol</span>
+        <label class="terms-wrapper checkbox-wrapper" for="terms">
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="terms" id="terms" required>
+            <span class="terms-text">
+                Declaro que li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade</strong> da escola Estrela do Amanhã.
+            </span>
         </label>
-
-        <label class="radio-inner" for="basketball">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="basketball" id="basketball">
-            <img src="assets/icons/basketball-02.svg" alt="ícone de basquete">
-            <span>Basquete</span>
-        </label>
-
-        <label class="radio-inner" for="swimming">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="swimming" id="swimming">
-            <img src="assets/icons/swimming.svg" alt="ícone de natação">
-            <span>Natação</span>
-        </label>
-
-        <label class="radio-inner" for="yoga">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="yoga" id="yoga">
-            <img src="assets/icons/yoga-02.svg" alt="ícone de yoga">
-            <span>Yoga</span>
-        </label>
-
-        <label class="radio-inner" for="volei">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="volei" id="volei">
-            <img src="assets/icons/volleyball.svg" alt="ícone de vôlei">
-            <span>Vôlei</span>
-        </label>
-
-        <label class="radio-inner" for="boxe">
-            <div class="radio-image"></div>
-            <input type="radio" name="sport" value="boxe" id="boxe">
-            <img src="assets/icons/boxing-glove-01.svg" alt="ícone de boxe">
-            <span>Boxe</span>
-        </label>
-
     </div>
-</div>
+
+    <div class="button-group">
+        <button type="button" class="button secondary">Salvar respostas</button>
+        <button type="submit" class="button primary">Fazer matrícula</button>
     </div>
-</fieldset>
-                </form>
+</form>
             </div>
         </main>
 
